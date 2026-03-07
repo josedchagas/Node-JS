@@ -41,4 +41,10 @@ assarPizza(1, true)
             .then(()=>{
                 console.log("Pedido finalizado")
             })
+            .catch((erro)=>{
+                console.log(erro)
+            })
+            .finally(()=>{
+                console.log("Processo finalizado")
+            })
 
